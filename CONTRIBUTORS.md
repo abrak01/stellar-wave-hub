@@ -487,9 +487,9 @@ Replace `YOUR_GITHUB_USERNAME`, `Your Name`, `YOUR_X_HANDLE`, and the role/proje
     <div
 	style="display:inline-block;width:130px;vertical-align:top;text-align:center;margin:8px"
 >
-	<a href="https://github.com/YOUR_GITHUB_USERNAME">
+	<a href="https://github.com/Buchi-Einstein">
 		<img
-			src="https://github.com/YOUR_GITHUB_USERNAME.png"
+			src="https://github.com/Buchi-Einstein.png"
 			width="80"
 			style="border-radius:50%"
 			alt="John-Flint"
@@ -523,7 +523,7 @@ Replace `YOUR_GITHUB_USERNAME`, `Your Name`, `YOUR_X_HANDLE`, and the role/proje
 				alt="Your Name"
 			/>
 			<br />
-			<sub><b>Your Name</b></sub>
+			<sub><b>Enemuo-debug</b></sub>
 		</a>
 		<br />
 		<a href="https://github.com/Enemuo-debug"
